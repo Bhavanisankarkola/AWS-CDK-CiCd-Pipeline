@@ -10,7 +10,7 @@ export class AwsCdkCiCdPipelineStack extends cdk.Stack {
     //AWS CodePipeline  
     const demopipeline = new CodePipeline(this, 'DemoPipeline', {
       synth : new ShellStep('Synth', {
-        input : CodePipelineSource.gitHub('sudhir-aws/aws-cdk-ci_cd-pipeline', 'main'),
+        input : CodePipelineSource.gitHub('Bhavanisankarkola/DE-Automation-Using-AWS-Services', 'main'),
         commands : [
           'npm ci',
           'npm run build',
